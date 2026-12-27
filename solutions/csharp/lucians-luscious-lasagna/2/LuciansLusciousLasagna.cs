@@ -1,0 +1,21 @@
+class Lasagna
+{
+    // TODO: define the 'ExpectedMinutesInOven()' method
+        public int ExpectedMinutesInOven() =>  40 ;    
+        
+    // TODO: define the 'RemainingMinutesInOven()' method
+        public int RemainingMinutesInOven( int actualMinutesInOven )
+        {
+            return ExpectedMinutesInOven() - actualMinutesInOven ;
+        }
+    // TODO: define the 'PreparationTimeInMinutes()' method
+        public int PreparationTimeInMinutes( int numberOfLayersAdded )
+        {
+            return 2 * numberOfLayersAdded ;
+        }
+    // TODO: define the 'ElapsedTimeInMinutes()' method
+        public int ElapsedTimeInMinutes ( int numberOfLayersAdded , int minutesInOven )
+        {
+            return  PreparationTimeInMinutes( numberOfLayersAdded ) + minutesInOven ;
+        }
+}
